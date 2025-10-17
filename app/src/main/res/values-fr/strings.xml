@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Mon application</string>
+    <string name="greeting">Bonjour %1$s!</string>
+    <string name="subtitle">Interface adaptative pour taille et orientation</string>
+    <string name="welcome">Bienvenue</string>
+    <string name="enter">Entrer</string>
+    <string name="select_language">Langue</string>
+</resources>
+

@@ -1,0 +1,9 @@
+<resources>
+    <dimen name="screen_padding">12dp</dimen>
+    <dimen name="content_spacing">10dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="text_size_large">22sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+</resources>
+

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Meine neue App</string>
+    <string name="greeting">Hallo %1$s!</string>
+    <string name="subtitle">Anpassungsfähige UI für Größe und Ausrichtung</string>
+    <string name="welcome">Willkommen</string>
+    <string name="enter">Eintreten</string>
+    <string name="select_language">Sprache</string>
+</resources>
+
